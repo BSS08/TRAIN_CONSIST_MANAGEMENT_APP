@@ -1,15 +1,21 @@
 import java.util.ArrayList;
-import java.util.List;
 
 public class Main{
-
     public static void main(String[] args) {
+        ArrayList<String> passengerBogies = new ArrayList<>();
 
-        System.out.println("=== Train Consist Management App ===");
+        passengerBogies.add("Sleeper");
+        passengerBogies.add("AC Chair");
+        passengerBogies.add("First Class");
 
-        List<String> trainConsist = new ArrayList<>();
+        System.out.println(passengerBogies);
 
-        System.out.println("Train consist initialized.");
-        System.out.println("Initial number of bogies: " + trainConsist.size());
+        passengerBogies.remove("AC Chair");
+
+        System.out.println(passengerBogies);
+
+        System.out.println(passengerBogies.contains("Sleeper"));
+
+        System.out.println(passengerBogies);
     }
 }
