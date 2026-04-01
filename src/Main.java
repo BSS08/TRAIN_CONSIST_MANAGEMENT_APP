@@ -1,21 +1,15 @@
-import java.util.ArrayList;
+import java.util.HashSet;
 
 public class Main{
     public static void main(String[] args) {
-        ArrayList<String> passengerBogies = new ArrayList<>();
+        HashSet<String> bogieIDs = new HashSet<>();
 
-        passengerBogies.add("Sleeper");
-        passengerBogies.add("AC Chair");
-        passengerBogies.add("First Class");
+        bogieIDs.add("BG101");
+        bogieIDs.add("BG102");
+        bogieIDs.add("BG103");
+        bogieIDs.add("BG101");
+        bogieIDs.add("BG102");
 
-        System.out.println(passengerBogies);
-
-        passengerBogies.remove("AC Chair");
-
-        System.out.println(passengerBogies);
-
-        System.out.println(passengerBogies.contains("Sleeper"));
-
-        System.out.println(passengerBogies);
+        System.out.println(bogieIDs);
     }
 }
